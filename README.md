@@ -68,15 +68,6 @@ python src/analysis.py --data data/processed/panel_data.csv
 
 Useful options for `analysis.py`: `--cutoff 2020-03-24` to change the lockdown date and `--no-interpolate` to use observed prices only.
 
-## Results
-
-Full tables, including every commodity and robustness checks, are in [`results/summary.md`](results/summary.md).
-
-![Category price indices](figures/category_trends.png)
-
-![Commodity-level estimates](figures/commodity_coefficients.png)
-
-State-wise changes and individual commodity trends: [`figures/state_changes.png`](figures/state_changes.png), [`figures/commodity_trends.png`](figures/commodity_trends.png).
 
 ## Limitations
 
@@ -92,5 +83,3 @@ The data are published by the Government of India. Please follow the portal's te
 ## Author
 
 Anjuman · [GitHub](https://github.com/anjuman14)
-
-Released under the [MIT License](LICENSE).
